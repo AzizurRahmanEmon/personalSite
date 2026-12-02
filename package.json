@@ -10,8 +10,8 @@
     "react-scripts": "^1.1.5"
   },
   "scripts": {
-    "start": "node init && craco start",
-    "build": "node init && craco build",
+    "start": "craco start",
+    "build": "craco build",
     "test": "craco test",
     "eject": "react-scripts eject"
   },
